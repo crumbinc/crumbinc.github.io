@@ -8,8 +8,8 @@
 <meta name="theme-color" content="#F3F5F8" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0E0F11" media="(prefers-color-scheme: dark)">
 <meta name="text-scale" content="scale">
-<title>Read labels online | Crumb</title>
-<meta name="description" content="An advanced option to have Google Cloud Vision read label photos with your own Google key, with a monthly limit you set.">
+<title>Online label reading | Crumb</title>
+<meta name="description" content="Website version only: an advanced option to have Google Cloud Vision read label photos with your own Google key, with a monthly limit you set.">
 <link rel="canonical" href="https://crumb.outbox.au/guides/read-labels-online/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
@@ -17,8 +17,8 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Crumb">
 <meta property="og:locale" content="en_AU">
-<meta property="og:title" content="Read labels online | Crumb">
-<meta property="og:description" content="An advanced option to have Google Cloud Vision read label photos with your own Google key, with a monthly limit you set.">
+<meta property="og:title" content="Online label reading | Crumb">
+<meta property="og:description" content="Website version only: an advanced option to have Google Cloud Vision read label photos with your own Google key, with a monthly limit you set.">
 <meta property="og:url" content="https://crumb.outbox.au/guides/read-labels-online/">
 <meta property="og:image" content="https://crumb.outbox.au/img/og-crumb.jpg">
 <meta property="og:image:alt" content="Crumb: Log what you actually cook. A food diary with no account, no ads, and no analytics.">
@@ -45,46 +45,19 @@
 <main id="main">
 <div class="page">
  <header>
-  <nav class="crumbs eyebrow" aria-label="Breadcrumb"><ol><li><a href="/guides/">Guides</a></li><li aria-current="page">Read labels online</li></ol></nav>
-  <h1>Read labels online</h1>
-  <p class="lead">An advanced option to have Google Cloud Vision read label photos with your own Google key, with a monthly limit you set.</p>
+  <p class="eyebrow">Guides</p>
+  <h1>Online label reading</h1>
+  <p class="lead">This guide has a new address: <a href="/guides/online-label-reading/">Online label reading</a>.</p>
  </header>
- <nav class="onpage card" aria-labelledby="onpage-h"><h2 id="onpage-h">On this page</h2><ul><li><a href="#before-you-start">Before you start</a></li><li><a href="#turn-it-on">Turn it on</a></li><li><a href="#make-and-add-a-key">Make and add a key</a></li><li><a href="#set-the-monthly-limit">Set the monthly limit</a></li><li><a href="#what-is-sent-and-when">What is sent, and when</a></li><li><a href="#turn-it-off-or-remove-the-key">Turn it off or remove the key</a></li><li><a href="#good-to-know">Good to know</a></li><li><a href="#questions">Questions</a></li><li><a href="#related-guides">Related guides</a></li></ul></nav>
- <article class="guide">
-<p>Crumb reads a label photo on this phone. Read labels online also has Google Cloud Vision read it, which does better on small or curved print. It reads nutrition labels, ingredients, the front of a pack, pack statements, and curved packs. It is advanced, and most people will not need it.</p>
-<figure class="shot"><picture><source media="(prefers-color-scheme: dark)" srcset="/guides/img/settings-read-labels-online-dark.webp"><img src="/guides/img/settings-read-labels-online-light.webp" alt="The Crumb Me tab, Settings, Read labels online: the Advanced note, the on and off switch, and Get a key on Google&#x27;s page." width="540" height="668" fetchpriority="high" decoding="async"></picture></figure>
-<section class="card"><h2 id="before-you-start">Before you start</h2>
-<ul><li>You need your own Google Cloud account and an API key for the Cloud Vision API. Google makes Cloud accounts for adults, and the row opens at 18.</li><li>It may be frustrating to set up, and no support is offered for it. If you are not sure what that means, leave it off.</li><li>Google gives some free reads each month and bills your account after that.</li></ul></section>
-<section class="card"><h2 id="turn-it-on">Turn it on</h2>
-<ol><li>Open Me, Settings, <strong>Read labels online</strong> and turn it on.</li><li><strong>Read labels online?</strong> lists what is sent, to whom, when, the cost, what happens offline, and how to turn it off. Tap <strong>Turn on</strong>, or <strong>Not now</strong> to leave it off.</li></ol></section>
-<section class="card"><h2 id="make-and-add-a-key">Make and add a key</h2>
-<ol><li>Tap <strong>Get a key on Google's page</strong>. It opens in your browser. Follow Google's steps to make a project, turn on the Cloud Vision API, and create an API key. Google may change those steps.</li><li>In Crumb, under <strong>This app in Google Cloud</strong>, tap <strong>Copy</strong> beside <strong>Package name</strong> and <strong>SHA-1 certificate fingerprint</strong>. In Google Cloud, add both as Android restrictions and limit the key to Cloud Vision API. That locks the key to Crumb.</li><li>Under <strong>Your Google Cloud Vision key</strong>, tap <strong>Paste</strong>, or type the key. <strong>Show the key</strong> and <strong>Hide the key</strong> switch the view.</li><li>Tap <strong>Test key</strong>. <strong>Key works</strong> means labels are read on this phone first, then online when the phone is unsure.</li></ol>
-<p>The key stays on this phone, locked by Android, and is never in a backup.</p></section>
-<section class="card"><h2 id="set-the-monthly-limit">Set the monthly limit</h2>
-<p>Under <strong>Monthly limit</strong>, keep the switch on. Set <strong>Reads per month</strong> with the buttons. It starts at 850 and moves in steps of 50. Crumb counts every photo it sends, by calendar month, and sends no more once the limit is reached. Google counts by its own billing month, so set the limit a little under Google's free amount. Above 850, or with the limit off, Crumb warns that Google may charge.</p></section>
-<section class="card"><h2 id="what-is-sent-and-when">What is sent, and when</h2>
-<ul><li><strong>Sent:</strong> the label photo, and nothing else.</li><li><strong>To:</strong> Google Cloud Vision, on your own key. Crumb has no server and sees nothing.</li><li><strong>When:</strong> after the phone has read the label, if it looks unsure, or when you tap <strong>Read again online</strong>.</li><li><strong>Offline:</strong> with no connection or an error, the phone's reading is used.</li></ul>
-<p>After a scan, the result says <strong>Read online</strong> or <strong>Read on this phone</strong>.</p></section>
-<section class="card"><h2 id="turn-it-off-or-remove-the-key">Turn it off or remove the key</h2>
-<p>Turn off <strong>Read labels online</strong>, or tap <strong>Remove key</strong> and confirm. The key stays valid on Google, so delete it there if you want it gone.</p></section>
-<section class="card"><h2 id="good-to-know">Good to know</h2>
-<ul><li>It shows only while <strong>Scan labels</strong> is on in Me, Settings, Features.</li><li>Label photos are deleted from the phone as soon as they are read. Google keeps or deletes a photo it received under its own terms.</li><li>Everything in Crumb works without it.</li></ul></section>
-<section class="card"><h2 id="questions">Questions</h2>
-<p><strong>Crumb says Key not accepted.</strong> Check you copied all of the key, and that the Cloud Vision API is on for its Google project.</p>
-<p><strong>Crumb says Google says no reads left.</strong> The free reads are used up or billing is not set up. <strong>Check usage on Google</strong> opens your usage page.</p>
-<p><strong>I reached my monthly limit.</strong> Crumb reads on this phone until the count starts again next month. You can raise <strong>Reads per month</strong>.</p></section>
-<section class="card"><h2 id="related-guides">Related guides</h2>
-<ul class="related"><li><a href="/guides/scan-a-barcode-or-a-label/">Scan a barcode or a label</a></li><li><a href="/guides/your-data-and-privacy/">Your data and privacy</a></li><li><a href="/guides/troubleshooting/">Troubleshooting</a></li></ul></section>
- </article>
- <nav class="pager" aria-label="More guides"><a rel="prev" href="/guides/your-data-and-privacy/"><small>Previous guide</small>Your data and privacy</a><a class="allguides" href="/guides/">All guides</a><a rel="next" href="/guides/settings-tour/"><small>Next guide</small>Settings tour</a></nav>
 </div>
+
 <p class="totop"><a href="#main">Back to top</a></p>
 </main>
 <footer>
  <div class="wrap">
   <div class="cols">
    <div class="footer-brand"><strong>Crumb</strong><p>A free, independent food diary for Android, made in Australia.</p></div>
-   <div><h2>Product</h2><ul><li><a href="/features/">Features</a></li><li><a href="/changes/">What has changed</a></li><li><a href="/#why">Why Crumb</a></li><li><a href="/beta/">Get Crumb</a></li></ul></div>
+   <div><h2>Product</h2><ul><li><a href="/features/">Features</a></li><li><a href="/changes/">What has changed</a></li><li><a href="/#why">Why Crumb</a></li><li><a href="/beta/">Get Crumb</a></li><li><a href="/download/">Website version</a></li></ul></div>
    <div><h2>Help</h2><ul><li><a href="/guides/" aria-current="page">Guides</a></li><li><a href="/support/">Support</a></li><li><a href="/support/#faq">Questions</a></li><li><a href="/backup/">Back up and restore</a></li></ul></div>
    <div><h2>Legal</h2><ul><li><a href="/privacy/">Privacy policy</a></li><li><a href="/notice/">Health and legal notice</a></li><li><a href="/delete-data/">Delete your data</a></li><li><a href="/about/">About and credits</a></li></ul></div>
   </div>
